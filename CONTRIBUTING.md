@@ -15,5 +15,16 @@ Thanks for improving the project. Keep changes focused, reproducible, and easy t
 - Update documentation when behavior or setup changes.
 - Include useful reproduction details for bug fixes.
 
+## Local setup and checks
+
+Install the exact dependency versions recorded in `package-lock.json` and run the repository tests before submitting changes:
+
+```bash
+npm ci
+npm test
+```
+
+Keep `node_modules/` out of commits; it is recreated from the lockfile.
+
 ## Pull requests
 Explain what changed, why it changed, and how it was verified. Note any known limitations or follow-up work.
